@@ -29,6 +29,7 @@ export interface Project {
   tech: ProjectTech[];
   tags: string[];
   links: { repo: string; demo?: string };
+  visitorAccess?: { email: string; password: string };
   accent: string;
   gradient: [string, string];
 }
@@ -70,6 +71,10 @@ export const projects: Project[] = [
       repo: "https://github.com/mayssaeBEN/W-WEB-201-PAR-2-1-corelab-8",
       demo: "https://client-mocha-omega.vercel.app",
     },
+    visitorAccess: {
+      email: "etudiant@basketball.fr",
+      password: "basket123",
+    },
     accent: "#A78BFA",
     gradient: ["#A78BFA", "#F472B6"],
   },
@@ -96,7 +101,6 @@ export const projects: Project[] = [
     tags: ["Laravel", "React"],
     links: {
       repo: "https://github.com/mayssaeBEN/connect_in-15",
-      demo: "https://backend-production-9a90.up.railway.app/feed/",
     },
     accent: "#F472B6",
     gradient: ["#F472B6", "#38BDF8"],

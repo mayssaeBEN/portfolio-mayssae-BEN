@@ -125,6 +125,31 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
             </a>
           )}
         </div>
+
+        {project.visitorAccess && (
+          <div
+            className="mt-5 rounded-2xl border border-border bg-surface/70 p-4"
+            aria-label="Accès visiteur à la démo"
+          >
+            <h4 className="text-sm font-semibold text-foreground">
+              Accès visiteur · compte étudiant de démonstration
+            </h4>
+            <dl className="mt-3 grid gap-3 sm:grid-cols-2">
+              <div className="min-w-0">
+                <dt className="text-xs font-medium text-muted-2">Adresse e-mail</dt>
+                <dd className="mt-1 select-all break-all rounded-lg bg-background/70 px-3 py-2 font-mono text-sm text-foreground">
+                  {project.visitorAccess.email}
+                </dd>
+              </div>
+              <div className="min-w-0">
+                <dt className="text-xs font-medium text-muted-2">Mot de passe</dt>
+                <dd className="mt-1 select-all break-all rounded-lg bg-background/70 px-3 py-2 font-mono text-sm text-foreground">
+                  {project.visitorAccess.password}
+                </dd>
+              </div>
+            </dl>
+          </div>
+        )}
       </div>
     </motion.article>
   );
