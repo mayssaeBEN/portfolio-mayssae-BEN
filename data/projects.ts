@@ -142,7 +142,9 @@ export const projects: Project[] = [
       { name: "Vitest", icon: SiVitest },
     ],
     tags: ["React", "Node.js", "TypeScript"],
-    links: {},
+    links: {
+      repo: "https://github.com/mayssaeBEN/job_aggregator",
+    },
     accent: "#38BDF8",
     gradient: ["#38BDF8", "#A78BFA"],
   },
