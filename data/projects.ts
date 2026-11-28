@@ -144,7 +144,14 @@ export const projects: Project[] = [
     tags: ["React", "Node.js", "TypeScript"],
     links: {
       repo: "https://github.com/mayssaeBEN/job_aggregator",
+      demo: "https://job-aggregator-cf1z.onrender.com",
     },
+    visitorAccess: {
+      email: "visiteur@example.com",
+      password: "Visiteur-Demo-2026!",
+    },
+    demoNote:
+      "Hébergement gratuit : le premier chargement de la démo peut prendre jusqu'à une minute.",
     accent: "#38BDF8",
     gradient: ["#38BDF8", "#A78BFA"],
   },
