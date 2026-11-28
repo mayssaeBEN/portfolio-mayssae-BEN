@@ -10,9 +10,12 @@ import {
   SiMysql,
   SiJavascript,
   SiAxios,
-  SiPhp,
+  SiTypescript,
+  SiPrisma,
+  SiDocker,
+  SiVitest,
 } from "react-icons/si";
-import { KeyRound, Layers } from "lucide-react";
+import { KeyRound } from "lucide-react";
 import type { IconComponent } from "./skills";
 
 export interface ProjectTech {
@@ -28,7 +31,7 @@ export interface Project {
   highlights: string[];
   tech: ProjectTech[];
   tags: string[];
-  links: { repo: string; demo?: string };
+  links: { repo?: string; demo?: string };
   visitorAccess?: { email: string; password: string };
   demoNote?: string;
   accent: string;
@@ -40,7 +43,7 @@ export const projectFilters = [
   "React",
   "Node.js",
   "Laravel",
-  "PHP",
+  "TypeScript",
 ] as const;
 
 export const projects: Project[] = [
@@ -115,27 +118,31 @@ export const projects: Project[] = [
     gradient: ["#F472B6", "#38BDF8"],
   },
   {
-    id: "mycinema",
-    title: "My Cinema",
-    subtitle: "Gestion de back-office",
+    id: "jobaggregator",
+    title: "Job Aggregator",
+    subtitle: "Agrégateur d'offres d'emploi · projet d'équipe",
     description:
-      "Interface d'administration sécurisée pour la gestion des stocks et des plannings d'un cinéma, développée en PHP 8.3 selon une architecture MVC claire et maintenable.",
+      "Plateforme qui rassemble des offres d'emploi venant de plusieurs sources, avec recherche, filtres, favoris, candidatures et recommandations personnalisées. Projet mené en équipe de cinq : je travaillais sur le pôle données — collecte des offres, normalisation, qualité, recherche et recommandations.",
     highlights: [
-      "Architecture MVC en PHP 8.3",
-      "Gestion des stocks et des plannings",
-      "Interface d'administration sécurisée",
-      "Base de données relationnelle MySQL",
+      "Intégration de l'API WeLoveDevs + Remotive et Arbeitnow",
+      "Normalisation et dédoublonnage des offres multi-sources",
+      "Recherche, filtres et classement par pertinence",
+      "Recommandations personnalisées avec solution de repli",
+      "Tableau de bord des tendances du marché",
+      "API Express testée avec Vitest, lancée avec Docker",
     ],
     tech: [
-      { name: "PHP 8.3", icon: SiPhp },
+      { name: "React", icon: SiReact },
+      { name: "TypeScript", icon: SiTypescript },
+      { name: "Node.js", icon: SiNodedotjs },
+      { name: "Express", icon: SiExpress },
       { name: "MySQL", icon: SiMysql },
-      { name: "MVC", icon: Layers },
+      { name: "Prisma", icon: SiPrisma },
+      { name: "Docker", icon: SiDocker },
+      { name: "Vitest", icon: SiVitest },
     ],
-    tags: ["PHP"],
-    links: {
-      repo: "https://github.com/mayssaeBEN/my-cinema",
-      demo: "https://frontend-lovat-three-73.vercel.app",
-    },
+    tags: ["React", "Node.js", "TypeScript"],
+    links: {},
     accent: "#38BDF8",
     gradient: ["#38BDF8", "#A78BFA"],
   },

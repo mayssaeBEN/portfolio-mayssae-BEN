@@ -69,7 +69,7 @@ export const timeline: TimelineItem[] = [
     category: "education",
     description: [
       "Formation intensive en développement web Full Stack en alternance (6 semaines en entreprise / 2 semaines en formation).",
-      "Acquisition de compétences front-end et back-end à travers des projets concrets : CoreLab, Connect'In, My Cinema.",
+      "Acquisition de compétences front-end et back-end à travers des projets concrets : CoreLab, Connect'In, Job Aggregator.",
     ],
     current: true,
   },

@@ -27,10 +27,10 @@ const mockups: Record<
     label: "connectin.app/feed",
     image: "/projects/connectin.png",
   },
-  mycinema: {
-    variant: "table",
-    label: "admin.mycinema.fr/planning",
-    image: "/projects/mycinema.png",
+  jobaggregator: {
+    variant: "dashboard",
+    label: "jobaggregator/dashboard",
+    image: "/projects/jobaggregator.jpg",
   },
 };
 
@@ -102,16 +102,18 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
         </div>
 
         <div className="mt-6 flex flex-wrap gap-3">
-          <a
-            href={project.links.repo}
-            target="_blank"
-            rel="noreferrer"
-            data-cursor="true"
-            className="inline-flex items-center gap-2 rounded-full border border-border-strong px-5 py-2.5 text-sm font-semibold text-foreground transition-colors hover:border-foreground/40"
-          >
-            <SiGithub className="size-4" />
-            Code source
-          </a>
+          {project.links.repo && (
+            <a
+              href={project.links.repo}
+              target="_blank"
+              rel="noreferrer"
+              data-cursor="true"
+              className="inline-flex items-center gap-2 rounded-full border border-border-strong px-5 py-2.5 text-sm font-semibold text-foreground transition-colors hover:border-foreground/40"
+            >
+              <SiGithub className="size-4" />
+              Code source
+            </a>
+          )}
           {project.links.demo && (
             <a
               href={project.links.demo}
