@@ -126,13 +126,17 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
           )}
         </div>
 
+        {project.demoNote && project.links.demo && (
+          <p className="mt-3 text-xs text-muted-2">{project.demoNote}</p>
+        )}
+
         {project.visitorAccess && (
           <div
             className="mt-5 rounded-2xl border border-border bg-surface/70 p-4"
             aria-label="Accès visiteur à la démo"
           >
             <h4 className="text-sm font-semibold text-foreground">
-              Accès visiteur · compte étudiant de démonstration
+              Accès visiteur · compte de démonstration
             </h4>
             <dl className="mt-3 grid gap-3 sm:grid-cols-2">
               <div className="min-w-0">

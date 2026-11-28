@@ -30,6 +30,7 @@ export interface Project {
   tags: string[];
   links: { repo: string; demo?: string };
   visitorAccess?: { email: string; password: string };
+  demoNote?: string;
   accent: string;
   gradient: [string, string];
 }
@@ -102,7 +103,14 @@ export const projects: Project[] = [
     tags: ["Laravel", "React"],
     links: {
       repo: "https://github.com/mayssaeBEN/connect_in-15",
+      demo: "https://connectin-zt0w.onrender.com/feed/",
     },
+    visitorAccess: {
+      email: "teddy@test.com",
+      password: "password",
+    },
+    demoNote:
+      "Hébergement gratuit : le premier chargement de la démo peut prendre jusqu'à une minute.",
     accent: "#F472B6",
     gradient: ["#F472B6", "#38BDF8"],
   },
