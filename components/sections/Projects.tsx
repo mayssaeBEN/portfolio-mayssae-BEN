@@ -66,7 +66,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
       </div>
 
       <div className={cn(isOdd && "lg:order-1")}>
-        <span className="font-display text-sm font-medium text-muted-2">
+        <span className="block font-display text-sm font-medium text-muted-2">
           Projet {String(index + 1).padStart(2, "0")}
         </span>
         <CursorPreview gradient={project.gradient} label={project.subtitle}>

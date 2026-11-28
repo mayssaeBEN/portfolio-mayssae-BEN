@@ -70,7 +70,7 @@ export default function Navbar() {
         <div className="mx-auto flex max-w-6xl items-center justify-between px-6 md:px-10">
           <div
             className={cn(
-              "flex w-full items-center justify-between rounded-full border px-4 py-2.5 transition-all duration-500 md:px-6",
+              "flex w-full items-center justify-between gap-2 rounded-full border px-4 py-2.5 transition-all duration-500 md:px-6",
               scrolled
                 ? "border-border bg-surface/70 backdrop-blur-xl shadow-[0_8px_30px_-15px_rgba(0,0,0,0.6)]"
                 : "border-transparent bg-transparent"
@@ -131,7 +131,7 @@ export default function Navbar() {
             <a
               href="#contact"
               data-cursor="true"
-              className="group btn-glow hidden items-center gap-1.5 rounded-full bg-linear-to-r from-primary to-secondary px-4 py-2 text-sm font-semibold text-background transition-transform hover:scale-105 md:flex"
+              className="group btn-glow hidden items-center gap-1.5 rounded-full bg-linear-to-r from-primary to-secondary px-4 py-2 text-sm font-semibold text-background transition-transform hover:scale-105 md:ml-auto md:flex lg:ml-0"
             >
               Me contacter
               <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />

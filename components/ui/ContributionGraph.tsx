@@ -71,7 +71,7 @@ export default function ContributionGraph() {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-80px" }}
       transition={{ duration: 0.6, ease }}
-      className="glow-border col-span-full rounded-3xl border border-border bg-surface/60 p-6 sm:p-7"
+      className="glow-border col-span-full min-w-0 rounded-3xl border border-border bg-surface/60 p-6 sm:p-7"
     >
       <div className="flex flex-wrap items-baseline justify-between gap-2">
         <h4 className="font-display text-base font-semibold text-foreground">

@@ -68,7 +68,7 @@ export default function Contact() {
           index="06"
           label="Contact"
           title="Travaillons ensemble"
-          description="En recherche active d'une alternance dès septembre 2026 — n'hésitez pas à me contacter pour échanger sur une opportunité ou un projet."
+          description="En recherche active d'une alternance et disponible immédiatement — n'hésitez pas à me contacter pour échanger sur une opportunité ou un projet."
         />
 
         <div className="grid gap-12 lg:grid-cols-[1fr_1.2fr] lg:gap-16">
@@ -91,11 +91,11 @@ export default function Contact() {
                     <span className="flex size-12 shrink-0 items-center justify-center rounded-2xl border border-border bg-surface-2/60 text-primary transition-colors group-hover:border-primary/40">
                       <item.icon className="size-5" />
                     </span>
-                    <div>
+                    <div className="min-w-0">
                       <p className="text-xs font-semibold uppercase tracking-[0.2em] text-muted-2">
                         {item.label}
                       </p>
-                      <p className="font-display text-base font-medium text-foreground sm:text-lg">
+                      <p className="font-display text-base font-medium break-words text-foreground sm:text-lg">
                         {item.value}
                       </p>
                     </div>

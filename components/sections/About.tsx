@@ -113,14 +113,14 @@ export default function About() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-80px" }}
               transition={{ duration: 0.6, ease, delay: 0.3 }}
-              className="mt-10 grid grid-cols-3 gap-4"
+              className="mt-10 grid grid-cols-3 gap-2 sm:gap-4"
             >
               {stats.map((stat) => (
                 <div
                   key={stat.label}
-                  className="glow-border rounded-2xl border border-border bg-surface/60 px-4 py-5 text-center"
+                  className="glow-border min-w-0 rounded-2xl border border-border bg-surface/60 px-2 py-5 text-center sm:px-4"
                 >
-                  <div className="font-display text-3xl font-semibold text-foreground sm:text-4xl">
+                  <div className="font-display text-2xl font-semibold text-foreground sm:text-4xl">
                     <Counter value={stat.value} suffix={stat.suffix} />
                   </div>
                   <p className="mt-2 text-xs leading-tight text-muted-2 sm:text-sm">

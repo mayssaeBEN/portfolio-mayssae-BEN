@@ -28,11 +28,11 @@ export default function Timeline() {
 
         <div ref={containerRef} className="relative">
           {/* Base line */}
-          <div className="absolute left-4 top-2 h-[calc(100%-1rem)] w-px bg-border md:left-1/2 md:-translate-x-1/2" />
+          <div className="absolute left-4 top-2 h-[calc(100%-1rem)] w-px bg-border lg:left-1/2 lg:-translate-x-1/2" />
           {/* Animated progress line */}
           <motion.div
             style={{ scaleY: scrollYProgress }}
-            className="absolute left-4 top-2 h-[calc(100%-1rem)] w-px origin-top bg-linear-to-b from-primary via-secondary to-accent md:left-1/2 md:-translate-x-1/2"
+            className="absolute left-4 top-2 h-[calc(100%-1rem)] w-px origin-top bg-linear-to-b from-primary via-secondary to-accent lg:left-1/2 lg:-translate-x-1/2"
           />
 
           <div className="space-y-10 md:space-y-14">
@@ -55,12 +55,12 @@ export default function Timeline() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, margin: "-100px" }}
                   transition={{ duration: 0.6, ease, delay: 0.05 }}
-                  className="relative pl-12 md:grid md:grid-cols-2 md:gap-x-12 md:pl-0"
+                  className="relative pl-12 lg:grid lg:grid-cols-2 lg:gap-x-12 lg:pl-0"
                 >
                   {/* Dot */}
                   <div
                     className={cn(
-                      "absolute left-4 top-1 flex size-9 -translate-x-1/2 items-center justify-center rounded-full border bg-surface md:left-1/2",
+                      "absolute left-4 top-1 flex size-9 -translate-x-1/2 items-center justify-center rounded-full border bg-surface lg:left-1/2",
                       accentBg
                     )}
                   >
@@ -74,8 +74,8 @@ export default function Timeline() {
                   <div
                     className={cn(
                       isEven
-                        ? "md:col-start-1 md:pr-16"
-                        : "md:col-start-2 md:pl-16"
+                        ? "lg:col-start-1 lg:pr-16"
+                        : "lg:col-start-2 lg:pl-16"
                     )}
                   >
                     <div className="glow-border group rounded-2xl border border-border bg-surface/60 p-6 transition-colors">

@@ -4,19 +4,19 @@ export const siteConfig = {
   url: "https://mayssae-bentayeb.fr",
   title: "Mayssae Bentayeb — Développeuse Full Stack",
   description:
-    "Portfolio de Mayssae Bentayeb, développeuse Full Stack en alternance (Epitech — Web@Académie). React, Node.js, TypeScript, Laravel — à la recherche d'une alternance dès septembre 2026.",
+    "Portfolio de Mayssae Bentayeb, développeuse Full Stack en alternance (Epitech — Web@Académie). React, Node.js, TypeScript, Laravel — disponible immédiatement pour une alternance.",
   role: "Développeuse Full Stack",
   location: "Paris 17ᵉ, France",
   email: "maysabentayeggn@gmail.com",
   phone: "07 67 38 30 84",
-  availability: "Recherche une alternance à partir de septembre 2026",
+  availability: "Disponible immédiatement · Recherche une alternance",
   rhythm: "Rythme : 6 semaines en entreprise / 2 semaines en formation",
   shortBio:
     "Étudiante en développement web Full Stack chez Epitech — Web@Académie. Curieuse, rigoureuse et autonome, je conçois des applications web robustes, de l'API à l'interface.",
   longBio: [
     "Étudiante en développement web Full Stack chez Epitech – Web@Académie, passionnée par les technologies numériques et le développement d'applications web.",
     "Curieuse, rigoureuse et autonome, j'ai acquis des compétences en développement front-end et back-end à travers plusieurs projets concrets — de la conception d'API sécurisées à la création d'interfaces modernes et accessibles.",
-    "Je recherche une alternance afin de mettre en pratique mes connaissances et contribuer à des projets innovants au sein d'une équipe professionnelle.",
+    "Disponible immédiatement, je recherche une alternance afin de mettre en pratique mes connaissances et contribuer à des projets innovants au sein d'une équipe professionnelle.",
   ],
   githubUsername: "mayssaeBEN",
   links: {
@@ -30,7 +30,7 @@ export const siteConfig = {
 export const heroRoles = [
   "Développeuse Full Stack",
   "React · Node.js · Laravel",
-  "En recherche d'alternance — sept. 2026",
+  "Disponible immédiatement",
 ] as const;
 
 export const navLinks = [

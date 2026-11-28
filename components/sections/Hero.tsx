@@ -223,7 +223,7 @@ export default function Hero() {
                 {"\n  "}
                 <span className="text-accent">disponible</span>
                 <span className="text-muted-2">:</span>{" "}
-                <span className="text-secondary">true</span>
+                <span className="text-primary">&apos;immédiatement&apos;</span>
                 <span className="text-muted-2">,</span>
                 {"\n"}
                 <span className="text-muted-2">{"}"}</span>
@@ -239,7 +239,7 @@ export default function Hero() {
           >
             <Sparkles className="size-4 text-accent" />
             <span className="font-display text-sm font-medium text-foreground">
-              Prête pour l&apos;alternance
+              Disponible immédiatement
             </span>
           </motion.div>
         </motion.div>

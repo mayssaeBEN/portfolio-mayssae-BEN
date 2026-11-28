@@ -57,8 +57,8 @@ export default function OpengraphImage() {
             maxWidth: 820,
           }}
         >
-          React · Node.js · TypeScript · Laravel — en recherche d&apos;une
-          alternance dès septembre 2026
+          React · Node.js · TypeScript · Laravel — disponible immédiatement
+          pour une alternance
         </div>
       </div>
     ),

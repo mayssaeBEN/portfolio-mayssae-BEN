@@ -48,8 +48,9 @@ export const projects: Project[] = [
     title: "CoreLab",
     subtitle: "Plateforme LMS collaborative",
     description:
-      "Plateforme d'apprentissage en ligne (LMS) sécurisée : gestion de cours et de quiz, rôles utilisateurs, import CSV et notifications, avec une suite de tests automatisés pour garantir la robustesse de l'application.",
+      "Plateforme d'apprentissage en ligne (LMS) sécurisée avec création de compte étudiant, accès aux cours et aux quiz, gestion des rôles, import CSV et notifications, avec une suite de tests automatisés pour garantir la robustesse de l'application.",
     highlights: [
+      "Création de compte étudiant avec accès immédiat aux cours",
       "Gestion de cours, quiz et rôles utilisateurs",
       "Authentification sécurisée (JWT + bcrypt)",
       "Import CSV & notifications en temps réel",

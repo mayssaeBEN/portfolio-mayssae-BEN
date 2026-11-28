@@ -117,9 +117,9 @@ export default function Github() {
         />
 
         {status === "loading" && (
-          <div className="grid gap-6 lg:grid-cols-[0.9fr_1.1fr]">
+          <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)]">
             <div className="h-64 animate-pulse rounded-3xl border border-border bg-surface/60" />
-            <div className="grid gap-4 sm:grid-cols-2">
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
               {[0, 1, 2, 3].map((i) => (
                 <div key={i} className="h-32 animate-pulse rounded-3xl border border-border bg-surface/60" />
               ))}
@@ -161,21 +161,22 @@ export default function Github() {
         )}
 
         {status === "success" && user && (
-          <div className="grid gap-6 lg:grid-cols-[0.9fr_1.1fr] lg:items-start">
+          <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:items-start">
+            {/* minmax(0, …) columns keep the wide contribution graph from stretching the page on small screens */}
             {/* Profile card */}
             <motion.div
               initial={{ opacity: 0, y: 24 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-80px" }}
               transition={{ duration: 0.6, ease }}
-              className="glow-border rounded-3xl border border-border bg-surface/60 p-7"
+              className="glow-border min-w-0 rounded-3xl border border-border bg-surface/60 p-6 sm:p-7"
             >
               <div className="flex items-center gap-4">
                 <div className="relative size-16 shrink-0 overflow-hidden rounded-2xl border border-border">
                   <Image src={user.avatar_url} alt={user.login} fill sizes="64px" />
                 </div>
-                <div>
-                  <h3 className="font-display text-xl font-semibold text-foreground">
+                <div className="min-w-0">
+                  <h3 className="font-display text-xl font-semibold break-words text-foreground">
                     {user.name ?? user.login}
                   </h3>
                   <p className="text-sm text-muted-2">@{user.login}</p>
@@ -254,9 +255,9 @@ export default function Github() {
             </motion.div>
 
             {/* Repos */}
-            <div className="grid gap-4 sm:grid-cols-2">
+            <div className="grid min-w-0 grid-cols-1 gap-4 sm:grid-cols-2">
               {topRepos.length === 0 && (
-                <p className="col-span-2 rounded-3xl border border-border bg-surface/60 p-8 text-center text-muted">
+                <p className="col-span-full rounded-3xl border border-border bg-surface/60 p-8 text-center text-muted">
                   Aucun dépôt public pour le moment.
                 </p>
               )}
@@ -274,7 +275,7 @@ export default function Github() {
                   className="glow-border group flex flex-col rounded-3xl border border-border bg-surface/60 p-6 transition-colors"
                 >
                   <div className="flex items-start justify-between gap-3">
-                    <h4 className="font-display text-base font-semibold text-foreground group-hover:text-primary">
+                    <h4 className="min-w-0 font-display text-base font-semibold break-words text-foreground group-hover:text-primary">
                       {repo.name}
                     </h4>
                     <ArrowUpRight className="size-4 shrink-0 text-muted-2 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-foreground" />
