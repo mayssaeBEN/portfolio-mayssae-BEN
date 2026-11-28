@@ -73,7 +73,7 @@ export const projects: Project[] = [
     ],
     tags: ["React", "Node.js"],
     links: {
-      repo: "https://github.com/mayssaeBEN/W-WEB-201-PAR-2-1-corelab-8",
+      repo: "https://github.com/mayssaeBEN/corelab",
       demo: "https://client-mocha-omega.vercel.app",
     },
     visitorAccess: {
