@@ -239,7 +239,7 @@ export default function Hero() {
           >
             <Sparkles className="size-4 text-accent" />
             <span className="font-display text-sm font-medium text-foreground">
-              Disponible immédiatement
+              Prête pour l&apos;alternance
             </span>
           </motion.div>
         </motion.div>

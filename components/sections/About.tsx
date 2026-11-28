@@ -39,7 +39,6 @@ export default function About() {
           index="01"
           label="À propos"
           title="Au-delà du code"
-          description="Curieuse, rigoureuse et autonome — je conçois des applications web robustes en gardant toujours un œil sur le détail et l'expérience utilisateur."
         />
 
         <div className="grid gap-16 lg:grid-cols-[0.85fr_1.15fr] lg:items-center lg:gap-20">

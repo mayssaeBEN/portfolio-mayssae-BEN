@@ -12,10 +12,10 @@ export const siteConfig = {
   availability: "Disponible immédiatement · Recherche une alternance",
   rhythm: "Rythme : 6 semaines en entreprise / 2 semaines en formation",
   shortBio:
-    "Étudiante en développement web Full Stack chez Epitech — Web@Académie. Curieuse, rigoureuse et autonome, je conçois des applications web robustes, de l'API à l'interface.",
+    "Curieuse, rigoureuse et autonome — je conçois des applications web robustes en gardant toujours un œil sur le détail et l'expérience utilisateur.",
   longBio: [
     "Étudiante en développement web Full Stack chez Epitech – Web@Académie, passionnée par les technologies numériques et le développement d'applications web.",
-    "Curieuse, rigoureuse et autonome, j'ai acquis des compétences en développement front-end et back-end à travers plusieurs projets concrets — de la conception d'API sécurisées à la création d'interfaces modernes et accessibles.",
+    "J'ai acquis des compétences en développement front-end et back-end à travers plusieurs projets concrets — de la conception d'API sécurisées à la création d'interfaces modernes et accessibles.",
     "Disponible immédiatement, je recherche une alternance afin de mettre en pratique mes connaissances et contribuer à des projets innovants au sein d'une équipe professionnelle.",
   ],
   githubUsername: "mayssaeBEN",
@@ -30,7 +30,6 @@ export const siteConfig = {
 export const heroRoles = [
   "Développeuse Full Stack",
   "React · Node.js · Laravel",
-  "Disponible immédiatement",
 ] as const;
 
 export const navLinks = [
