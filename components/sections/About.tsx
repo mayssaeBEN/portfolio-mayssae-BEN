@@ -26,7 +26,7 @@ const softSkillIcons: Record<string, typeof Users> = {
 };
 
 const stats = [
-  { value: 3, suffix: "", label: "Projets concrets réalisés" },
+  { value: 4, suffix: "", label: "Projets concrets réalisés" },
   { value: 5, suffix: "", label: "Langues parlées" },
   { value: 2027, suffix: "", label: "Fin de formation RNCP 5" },
 ];

@@ -14,6 +14,9 @@ import {
   SiPrisma,
   SiDocker,
   SiVitest,
+  SiNextdotjs,
+  SiTailwindcss,
+  SiClaude,
 } from "react-icons/si";
 import { KeyRound } from "lucide-react";
 import type { IconComponent } from "./skills";
@@ -47,6 +50,38 @@ export const projectFilters = [
 ] as const;
 
 export const projects: Project[] = [
+  {
+    id: "mathscles",
+    title: "Maths Clés",
+    subtitle: "Plateforme éducative avec IA · projet personnel",
+    description:
+      "Plateforme d'apprentissage des mathématiques née de mon expérience d'enseignante : l'élève choisit son niveau, un diagnostic repère ses difficultés, puis des cours adaptés et des QCM adaptatifs le font progresser à son rythme, sans pression ni jugement. Chaque erreur le ramène au bon passage du cours, et un coach IA peut lui expliquer autrement.",
+    highlights: [
+      "Diagnostic adaptatif et parcours personnalisé par notion",
+      "12 notions, QCM générés à l'infini sur 3 niveaux de difficulté",
+      "Erreurs typiques reconnues et retour automatique au cours",
+      "Coach IA intégré via l'API Claude, sécurisé côté serveur",
+      "Responsive, mode nuit, progression enregistrée sans compte",
+      "96 tests automatisés avec Vitest",
+    ],
+    tech: [
+      { name: "Next.js", icon: SiNextdotjs },
+      { name: "React", icon: SiReact },
+      { name: "TypeScript", icon: SiTypescript },
+      { name: "Tailwind CSS", icon: SiTailwindcss },
+      { name: "API Claude", icon: SiClaude },
+      { name: "Zod", icon: SiZod },
+      { name: "Vitest", icon: SiVitest },
+    ],
+    tags: ["React", "TypeScript"],
+    links: {
+      repo: "https://github.com/mayssaeBEN/maths-cles",
+      demo: "https://maths-cles.vercel.app",
+    },
+    demoNote: "Accès libre et sans compte : la démo s'ouvre directement.",
+    accent: "#34D399",
+    gradient: ["#34D399", "#A78BFA"],
+  },
   {
     id: "corelab",
     title: "CoreLab",

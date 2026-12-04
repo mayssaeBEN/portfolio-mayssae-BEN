@@ -17,6 +17,11 @@ const mockups: Record<
   string,
   { variant: "dashboard" | "feed" | "table"; label: string; image?: string }
 > = {
+  mathscles: {
+    variant: "dashboard",
+    label: "maths-cles.vercel.app",
+    image: "/projects/mathscles.jpg",
+  },
   corelab: {
     variant: "dashboard",
     label: "app.corelab.io/dashboard",
@@ -174,7 +179,7 @@ export default function Projects() {
           index="04"
           label="Projets"
           title="Réalisations récentes"
-          description="Trois projets concrets, menés du cahier des charges à la mise en production, illustrant mes compétences front-end, back-end et architecture."
+          description="Quatre projets concrets, menés de la conception à la mise en production, illustrant mes compétences front-end, back-end et architecture."
         />
 
         <div className="mb-12 flex flex-wrap gap-2">
